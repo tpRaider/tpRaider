@@ -11,7 +11,7 @@
 
 ---
 
-##About Me :
+## About Me :
 
 I'm a passionate software developer focused on building useful digital products, automation systems, and innovative software solutions.
 
@@ -25,7 +25,7 @@ I enjoy turning ideas into real-world applications, exploring emerging technolog
 
 ---
 
-##Technologies & Tools
+## Technologies & Tools
 
 ### Languages & Development
 
