@@ -3,7 +3,7 @@
 
 #  Hey, I'm Chihwanda Con Raider_
 
-### Self-Learning Developer | Full-Stack Developer
+### Self-Learning Dev | Full-Stack Dev
 
 **Building ideas into reality, one line of code at a time.**
 
