@@ -1,16 +1,14 @@
 
 <div align="center">
 
-#  Hey, I'm Chihwanda Con, Raider_ 👋
+#  Hey, I'm Chihwanda Con Raider_
 
 ### Self-Learning Developer | Full-Stack Developer
 
 **Building ideas into reality, one line of code at a time.**
 
-<!-- ANIMATED BANNER -->
-<!-- Add your animated GIF at assets/raider-banner.gif -->
 
-<img src="assets/raider-banner.gif" width="100%" alt="Raider Animated Developer Banner"/>
+<img src="assets/banner.png" width="100%" alt="Raider_ Developer Banner"/>
 
 </div>
 
@@ -35,13 +33,13 @@ I enjoy turning ideas into real-world applications, exploring emerging technolog
 ### Languages & Development
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=js,nodejs,html,css,react,python,json" />
+<img src="https://skillicons.dev/icons?i=js,nodejs,html,css,react,mysql,json" />
 </p>
 
 ### Tools & Platforms
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,android,linux,figma" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,android,spckeditor,linux,figma" />
 </p>
 
 ---
