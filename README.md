@@ -7,14 +7,11 @@
 
 **Building ideas into reality, one line of code at a time.**
 
-
-<img src="assets/banner.png" width="100%" alt="Raider_ Developer Banner"/>
-
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 About Me :
 
 I'm a passionate software developer focused on building useful digital products, automation systems, and innovative software solutions.
 
@@ -39,7 +36,7 @@ I enjoy turning ideas into real-world applications, exploring emerging technolog
 ### Tools & Platforms
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,android,spckeditor,linux,figma" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,figma" />
 </p>
 
 ---
