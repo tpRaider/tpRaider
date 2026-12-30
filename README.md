@@ -1,13 +1,13 @@
-<!-- ===== HERO ===== -->
+
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:FF2E93,100:00C6FF&height=220&section=header&text=tpRaider&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="tpRaider" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:FF2E93,100:00C6FF&height=220&section=header&text=tpRaider&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Chihwanda Con, Raider" />
 </p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF2E93&center=true&vCenter=true&width=500&lines=Full-Stack+Web+Developer;Node.js+%26+Express;React+%26+TypeScript" alt="Full-Stack Web Developer" />
 </p>
 
-## 👋 About Me
+## About Me :
 
 I’m **Raider_**, a web developer working across the front end and back end.
 
@@ -15,36 +15,27 @@ I’m **Raider_**, a web developer working across the front end and back end.
 - I build servers with Node.js and Express
 - l store and exchange data with MySQL and JSON
 
-## 🚀 Tech Stack
+##  🚀 Tech Stack 
 
-### Front End
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS, JavaScript" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts" alt="HTML, CSS, JavaScript, TypeScript" />
 </p>
 
-### Back End
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js, Express" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,react,express" alt="Node.js, React, Express" />
 </p>
 
-### Full Stack
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,react" alt="TypeScript, React" />
-</p>
-
-### Database & Data
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
   <img height="48" src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON" />
 </p>
-
 ## 💼 Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>🌐 Trinity Prisma-Tech</h3>
-      <p>A hosting website for bot hosting and private panel servers.</p>
+      <p>A bot hosting website.</p>
       <p><img src="https://img.shields.io/badge/Coming_Soon-7F00FF?style=for-the-badge" alt="Coming soon" /></p>
     </td>
     <td width="50%" valign="top">
