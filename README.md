@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF2E93&center=true&vCenter=true&width=500&lines=Full-Stack+Web+Developer;Node.js+%26+Express;React+%26+TypeScript" alt="Full-Stack Web Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=C9A7FF&center=true&vCenter=true&width=500&lines=Full-Stack+Web+Developer;Node.js+%26+Express;React+%26+TypeScript" alt="Full-Stack Web Developer" />
 </p>
 
 ## About Me :
