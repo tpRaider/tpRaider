@@ -47,12 +47,12 @@ I’m **Raider_**, a web developer working across the front end and back end.
 <table align="center">
   <tr>
     <td width="420" align="center" valign="top">
-      <h3>🪩Prisma -Host</h3>
+      <h3>Prisma -Host</h3>
       <p>Bot hosting web.</p>
       <p><img src="https://img.shields.io/badge/Coming_Soon-7F00FF?style=for-the-badge" alt="Coming soon" /></p>
     </td>
     <td width="420" align="center" valign="top">
-      <h3>🤖 AniVerse</h3>
+      <h3>AniVerse -MD</h3>
       <p>A WhatsApp bot.</p>
       <p><img src="https://img.shields.io/badge/Coming_Soon-7F00FF?style=for-the-badge" alt="Coming soon" /></p>
     </td>
