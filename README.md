@@ -21,20 +21,19 @@ I’m **Raider_**, a web developer working across the front end and back end.
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react" alt="HTML, CSS, JavaScript, TypeScript, React" />
 </p>
-<br>
 
 <h3 align="center">Back-end</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js, Express" />
 </p>
-<br>
 
 <h3 align="center">Databases</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
   <img src="./json.svg" width="48" height="48" alt="JSON" />
 </p>
-<br>
+
+</hr>
 
 ## 💻 Tools : 
 <h3 align="center">Tools / DevOps</h3>
