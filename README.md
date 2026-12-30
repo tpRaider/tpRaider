@@ -7,7 +7,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=C9A7FF&center=true&vCenter=true&width=500&lines=Full-Stack+Web+Developer;Node.js+%26+Express;React+%26+TypeScript" alt="Full-Stack Web Developer" />
 </p>
 
-## About Me :
+## 👤 About Me :
 
 I’m **Raider_**, a web developer working across the front end and back end.
 
@@ -36,7 +36,7 @@ I’m **Raider_**, a web developer working across the front end and back end.
 </p>
 <br>
 
-## Tools :
+## 💻 Tools : 
 <h3 align="center">Tools / DevOps</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=vscode,linux,git,github,docker" alt="VS Code, Linux, Git, GitHub, Docker" />
