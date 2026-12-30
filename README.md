@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:FF2E93,100:00C6FF&height=220&section=header&text=tpRaider&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Chihwanda Con, Raider" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:FF2E93,100:00C6FF&height=220&section=header&text=Raider_&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="Chihwanda Con, Raider_" />
 </p>
 
 <p align="center">
@@ -36,7 +36,7 @@ I’m **Raider_**, a web developer working across the front end and back end.
 </p>
 <br>
 
-## 💼 Featured Projects
+## 💼 Featured Projects :
 
 <table>
   <tr>
