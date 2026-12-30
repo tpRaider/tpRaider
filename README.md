@@ -1,100 +1,83 @@
-
-<div align="center">
-
-#  Hey, I'm Chihwanda Con Raider_
-
-### Self-Learning Dev | Full-Stack Dev
-
-**Building ideas into reality, one line of code at a time.**
-
-</div>
-
----
-
-## About Me :
-
-I'm a passionate software developer focused on building useful digital products, automation systems, and innovative software solutions.
-
-I enjoy turning ideas into real-world applications, exploring emerging technologies, and continuously improving my engineering skills.
-
--  Currently building **AniVerse, Prisma -XVL**, and other independent software projects.
--  Focused on full-stack and software development.
--  Interested in AI, automation, and intelligent applications.
--  Continuously learning and exploring new technologies.
--  Open to collaboration, open-source contributions, and opportunities.
-
----
-
-## Technologies & Tools
-
-### Languages & Development
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=js,nodejs,html,css,react,mysql,json" />
+<!-- ===== HERO ===== -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:FF2E93,100:00C6FF&height=220&section=header&text=tpRaider&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38" alt="tpRaider" />
 </p>
 
-### Tools & Platforms
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,figma" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF2E93&center=true&vCenter=true&width=500&lines=Full-Stack+Web+Developer;Node.js+%26+Express;React+%26+TypeScript" alt="Full-Stack Web Developer" />
 </p>
 
----
+## 👋 About Me
 
-## 🚀 Featured Projects
+I’m **Raider_**, a web developer working across the front end and back end.
 
-| Project | Description |
-|:---|:---|
-| **AniVerse** | Anime-inspired WhatsApp automation bot. |
-| **Prisma -XVL** | An AI image-generation model project. |
-| **Trinity Prisma -Tech** | Community workspace and development platform. |
+- I build interfaces with HTML, CSS, JavaScript and React
+- I build servers with Node.js and Express
+- l store and exchange data with MySQL and JSON
 
-Explore my repositories for upcoming projects and development updates.
+## 🚀 Tech Stack
 
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=tpRaider&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tpRaider&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=tpRaider&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🌐 Connect With Me
-
-I'm always open to connecting with developers, collaborating on exciting projects, and exploring new opportunities.
-
-<p align="left">
-
-<a href="https://github.com/tpRaider">
-<img src="https://img.shields.io/badge/GitHub-tpRaider-181717?style=for-the-badge&logo=github" />
-</a>
-
-<a href="mailto:tp.raider12@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<a href="https://t.me/tp_raider">
-<img src="https://img.shields.io/badge/Telegram-%40tp__raider-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
-</a>
-
+### Front End
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS, JavaScript" />
 </p>
 
----
+### Back End
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js, Express" />
+</p>
 
-<div align="center">
+### Full Stack
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,react" alt="TypeScript, React" />
+</p>
 
-### 💡 Keep Learning. Keep Building. Keep Creating.
+### Database & Data
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
+  <img height="48" src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON" />
+</p>
 
-**© 2026 Raider. All Rights Reserved.**
+## 💼 Featured Projects
 
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 Trinity Prisma-Tech</h3>
+      <p>A hosting website for bot hosting and private panel servers.</p>
+      <p><img src="https://img.shields.io/badge/Coming_Soon-7F00FF?style=for-the-badge" alt="Coming soon" /></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 AniVerse</h3>
+      <p>A WhatsApp automation bot.</p>
+      <p><img src="https://img.shields.io/badge/Coming_Soon-FF2E93?style=for-the-badge" alt="Coming soon" /></p>
+    </td>
+  </tr>
+</table>
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tpRaider&theme=radical" alt="GitHub activity" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tpRaider&theme=radical" alt="Top languages" />
+  <img src="https://streak-stats.demolab.com?user=tpRaider&theme=radical" alt="Contribution streak" />
+</p>
+
+## 💬 Stay Connected
+
+<p align="center">
+  <a href="https://whatsapp.com/channel/0029VbE4xAXCXC3J794MvI0z">
+    <img height="60" src="https://img.shields.io/badge/Our_WhatsApp_Channel-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Our WhatsApp Channel" />
+  </a>
+</p>
+
+<p align="center">
+  <b></b>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,50:FF2E93,100:7F00FF&height=120&section=footer" alt="" />
+</p>
