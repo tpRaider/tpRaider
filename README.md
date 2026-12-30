@@ -17,31 +17,38 @@ I’m **Raider_**, a web developer working across the front end and back end.
 
 ##  🚀 Tech Stack 
 
+<h3 align="center">Front-end</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts" alt="HTML, CSS, JavaScript, TypeScript" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react" alt="HTML, CSS, JavaScript, TypeScript, React" />
 </p>
+<br>
 
+<h3 align="center">Back-end</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,react,express" alt="Node.js, React, Express" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js, Express" />
 </p>
+<br>
 
+<h3 align="center">Databases</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" />
-  <img height="48" src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON" />
+  <img src="./json.svg" width="48" height="48" alt="JSON" />
 </p>
+<br>
+
 ## 💼 Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌐 Trinity Prisma-Tech</h3>
-      <p>A bot hosting website.</p>
+      <h3>Prisma -Host</h3>
+      <p>Bot host web.</p>
       <p><img src="https://img.shields.io/badge/Coming_Soon-7F00FF?style=for-the-badge" alt="Coming soon" /></p>
     </td>
     <td width="50%" valign="top">
       <h3>🤖 AniVerse</h3>
-      <p>A WhatsApp automation bot.</p>
-      <p><img src="https://img.shields.io/badge/Coming_Soon-FF2E93?style=for-the-badge" alt="Coming soon" /></p>
+      <p>A WhatsApp bot.</p>
+      <p><img src="https://img.shields.io/badge/Coming_Soon-7F00FF?style=for-the-badge" alt="Coming soon" /></p>
     </td>
   </tr>
 </table>
